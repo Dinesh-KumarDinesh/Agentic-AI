@@ -1,0 +1,13 @@
+{
+    "ApplicationURL": {
+        "ProductionURL": "https://www.standard.com/"
+    },
+    "VerifyTitle": {
+        "HomePageTitle": "The Standard",
+        "CreateAnAccountTitle": "Create An Account | The Standard"
+    },
+    "VerifyURL": {
+        "LoginURL": "https://dummy.com/",
+        "CreateAccountURL": "https://www.dummy.com/create-account"
+    }
+}

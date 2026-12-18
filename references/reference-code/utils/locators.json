@@ -1,0 +1,10 @@
+{
+    "HomePageLocators": {
+        "LoginButton": "Log In"
+    },
+    "CreatePageLocators": {
+        "CreateAccount": "Create an account",
+        "RetirementPlan": "My Retirement Plan",
+        "CreateAnAccount": "Create an Account"
+    }
+}
