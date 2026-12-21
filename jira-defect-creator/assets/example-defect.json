@@ -1,0 +1,16 @@
+{
+  "projectKey": "DEMO",
+  "issueType": "Bug",
+  "summary": "[Login] HTTP 500 after clicking Sign In",
+  "description": "Sign-in fails with an HTTP 500 response.",
+  "stepsToReproduce": [
+    "Open the login page",
+    "Enter valid credentials",
+    "Click Sign In"
+  ],
+  "expectedResult": "User signs in successfully.",
+  "actualResult": "HTTP 500 error is displayed.",
+  "environment": null,
+  "priority": null,
+  "severity": null
+}

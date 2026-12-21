@@ -1,0 +1,3 @@
+interface:
+  display_name: "Jira Defect Creator"
+  short_description: "Validate, review, create and verify Jira bugs"
