@@ -1,5 +1,5 @@
 ---
-name: playwright-automation
+name: playwright-automation-skill
 description: Enterprise Playwright (JavaScript, ES modules) automation workflow for requirements, user stories, enhancements, defects and change requests. Runs five stages - requirement analysis with headed Playwright CLI exploration, application journey analysis, locator analysis (P1, P2, P3 priority), script generation in the tests / implementation / pages / utils framework, and a read-only review-fix loop. Use this skill whenever the user posts a requirement or automation ask, or mentions Playwright scripts, page objects, locators, test data, framework standards, reviewing or stabilizing Playwright tests, even if they do not say "skill".
 ---
 

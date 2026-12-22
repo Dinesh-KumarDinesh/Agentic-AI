@@ -1,5 +1,5 @@
 ---
-name: jira-defect-creator
+name: jira-defect-creator-skill
 description: create jira bug reports and defects when a user asks to create a jira defect, raise an issue, file a bug, or log a defect. use connected jira mcp first and chrome devtools mcp only as an authorized fallback; validate, check duplicates, confirm, create and verify.
 ---
 # Jira defect creator
